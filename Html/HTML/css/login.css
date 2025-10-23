@@ -1,0 +1,105 @@
+body {
+  background-color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+}
+
+header {
+  background-color: rgb(14, 203, 14);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+.site-title {
+  display: flex;
+  align-items: center;
+}
+
+.site-logo {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+.site-caption {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.theme-switch,
+.active-user {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+
+.main-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.login-container {
+  background-color: white;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  width: 250px;
+  height: auto;
+  padding: 20px;
+  text-align: center;
+
+}
+
+.login-container img {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+.login-container input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+
+.btn-login {
+  background-color: rgb(15, 222, 15);
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 95%;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.btn-login:hover {
+  background-color: rgb(15, 222, 15);
+}
+
+.btn-login img {
+  width: 16px;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+footer {
+  background-color: rgb(14, 203, 14);
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
