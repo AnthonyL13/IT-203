@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Trailhead Outdoors — premium hiking, camping, and trail gear. Seven essentials, field-tested." />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <title>Trailhead Outdoors | Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section id="header">
+    <a href="index.html" class="brand-logo">Trailhead<span>Outdoors</span></a>
+    <div>
+      <ul id="navbar">
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="blog.html">Trails</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li id="lg-bag">
+          <a href="cart.html" class="cart-link" title="Cart" aria-label="Cart"><i class="fa fa-shopping-cart" aria-hidden="true"></i><span id="cart-count" class="cart-badge" hidden>0</span></a>
+        </li>
+        <li id="account"><a href="login.html" title="Account"><i class="fa fa-user-circle" aria-hidden="true"></i></a></li>
+        <li id="close-li"><a href="#" id="close" title="Close menu"><i class="fa fa-times" aria-hidden="true"></i></a></li>
+      </ul>
+    </div>
+    <div id="mobile">
+      <a href="cart.html" title="Cart" aria-label="Cart"><i class="fa fa-shopping-cart" aria-hidden="true"></i></a>
+      <i id="bar" class="fa fa-outdent" aria-hidden="true"></i>
+    </div>
+  </section>
+
+  <section id="hero">
+    <p class="hero-eyebrow">New season · Free shipping over $75</p>
+    <h1>Gear up for the trail ahead</h1>
+    <p class="hero-lead">Curated outdoor essentials — boots, shelter, packs, and camp kit — tested on real miles, not just lookbooks.</p>
+    <a href="shop.html" class="btn-primary">Shop all 7 essentials</a>
+  </section>
+
+  <section id="feature" class="section-p1">
+    <div class="fe-box">
+      <i class="fa fa-truck fe-icon" aria-hidden="true"></i>
+      <h6>Free Shipping</h6>
+    </div>
+    <div class="fe-box">
+      <i class="fa fa-leaf fe-icon" aria-hidden="true"></i>
+      <h6>Sustainable Picks</h6>
+    </div>
+    <div class="fe-box">
+      <i class="fa fa-shield fe-icon" aria-hidden="true"></i>
+      <h6>30-Day Returns</h6>
+    </div>
+    <div class="fe-box">
+      <i class="fa fa-compass fe-icon" aria-hidden="true"></i>
+      <h6>Expert Advice</h6>
+    </div>
+  </section>
+
+  <section id="products1" class="section-p1">
+    <h2>Trail-tested essentials</h2>
+    <p>Seven products we stand behind — nothing extra, just what you need outside.</p>
+    <div class="pro-container pro-container--seven" id="product-list"></div>
+  </section>
+
+  <section id="banner" class="section-m1">
+    <h4>Member perks</h4>
+    <h2>Join the trail crew — <span>15% off</span> your first order</h2>
+    <a href="shop.html" class="btn-outline-light">Explore gear</a>
+  </section>
+
+  <section id="newletter" class="section-p1 section-m1">
+    <div class="newtext">
+      <h4>Trail notes newsletter</h4>
+      <p>Route ideas, gear care tips, and <span>early access</span> to restocks.</p>
+    </div>
+    <form class="form" action="#" onsubmit="return false;">
+      <input type="email" placeholder="Your email address" aria-label="Email" />
+      <button type="submit" class="normal">Subscribe</button>
+    </form>
+  </section>
+
+  <footer class="section-p1">
+    <div class="col">
+      <a href="index.html" class="brand-logo brand-logo--footer">Trailhead<span>Outdoors</span></a>
+      <h4>Contact</h4>
+      <p><strong>Flagship:</strong> Rizal Street, Hilongos, Leyte 6526, Philippines</p>
+      <p><strong>Phone:</strong> +639016169140</p>
+      <p><strong>Hours:</strong> 9:00 – 18:00, Mon – Sat</p>
+      <div class="follow">
+        <h4>Follow us</h4>
+        <div class="icon">
+          <i class="fa fa-instagram" aria-hidden="true"></i>
+          <i class="fa fa-twitter" aria-hidden="true"></i>
+          <i class="fa fa-facebook" aria-hidden="true"></i>
+          <i class="fa fa-youtube-play" aria-hidden="true"></i>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <h4>About</h4>
+      <a href="about.html">Our story</a>
+      <a href="#">Shipping</a>
+      <a href="#">Returns</a>
+      <a href="#">Privacy</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="col">
+      <h4>Account</h4>
+      <a href="login.html">Sign in</a>
+      <a href="cart.html">View cart</a>
+      <a href="shop.html">Shop</a>
+      <a href="#">Order help</a>
+    </div>
+    <div class="col install">
+      <h4>We accept</h4>
+      <p>Gcash · Maya · Landbank · BDO</p>
+      <p class="footer-tagline">Built for people who'd rather be outside.</p>
+    </div>
+    <div class="copyright">
+      <p>© 2026 Trailhead Outdoors  </p>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

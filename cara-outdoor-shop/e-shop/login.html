@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <title>Account | Trailhead Outdoors</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section id="header">
+    <a href="index.html" class="brand-logo">Trailhead<span>Outdoors</span></a>
+    <div>
+      <ul id="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="blog.html">Trails</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li id="lg-bag">
+          <a href="cart.html" class="cart-link"><i class="fa fa-shopping-cart" aria-hidden="true"></i><span id="cart-count" class="cart-badge" hidden>0</span></a>
+        </li>
+        <li id="account"><a href="login.html" class="active"><i class="fa fa-user-circle" aria-hidden="true"></i></a></li>
+        <a href="#" id="close"><i class="fa fa-times" aria-hidden="true"></i></a>
+      </ul>
+    </div>
+    <div id="mobile">
+      <a href="cart.html"><i class="fa fa-shopping-cart" aria-hidden="true"></i></a>
+      <i id="bar" class="fa fa-outdent" aria-hidden="true"></i>
+    </div>
+  </section>
+
+  <section id="page-header" class="about-header">
+    <h2>Your account</h2>
+    <p>Sign in to track orders and save gear lists</p>
+  </section>
+
+  <section class="account-page section-p1">
+    <div class="form-container">
+      <div class="form-btn">
+        <span onclick="login()">Sign in</span>
+        <span onclick="register()">Sign up</span>
+        <hr id="Indicator">
+      </div>
+
+      <form id="LoginForm">
+        <h3>Welcome back</h3>
+        <input type="text" placeholder="Username" aria-label="Username" />
+        <input type="password" placeholder="Password" aria-label="Password" />
+        <a href="#">Forgot password?</a>
+        <button type="submit" class="normal">Sign in</button>
+        <a href="#" onclick="register()">Don't have an account? Sign up</a>
+      </form>
+
+      <form id="RegForm">
+        <h3>Create account</h3>
+        <input type="text" placeholder="Username" aria-label="Username" />
+        <input type="email" placeholder="Email" aria-label="Email" />
+        <input type="password" placeholder="Password" aria-label="Password" />
+        <button type="submit" class="normal">Create account</button>
+        <a href="#" onclick="login()">Already have an account? Sign in</a>
+      </form>
+    </div>
+  </section>
+
+  <footer class="section-p1">
+    <div class="col">
+      <a href="index.html" class="brand-logo brand-logo--footer">Trailhead<span>Outdoors</span></a>
+      <h4>Contact</h4>
+      <p><strong>Flagship:</strong> 284 Ridge Road, Boulder, CO 80302</p>
+      <p><strong>Phone:</strong> (720) 555-0142</p>
+      <p><strong>Hours:</strong> 9:00 – 18:00, Mon – Sat</p>
+    </div>
+    <div class="col">
+      <h4>About</h4>
+      <a href="about.html">Our story</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="col">
+      <h4>Account</h4>
+      <a href="login.html">Sign in</a>
+      <a href="cart.html">View cart</a>
+    </div>
+    <div class="copyright">
+      <p>© 2026 Trailhead Outdoors</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      var LoginForm = document.getElementById("LoginForm");
+      var RegForm = document.getElementById("RegForm");
+      var Indicator = document.getElementById("Indicator");
+
+      function register() {
+        RegForm.style.transform = "translateX(0px)";
+        LoginForm.style.transform = "translateX(0px)";
+        Indicator.style.transform = "translateX(100px)";
+      }
+      function login() {
+        RegForm.style.transform = "translateX(300px)";
+        LoginForm.style.transform = "translateX(300px)";
+        Indicator.style.transform = "translateX(0px)";
+      }
+
+      if (LoginForm) {
+        LoginForm.addEventListener("submit", function(e) {
+          e.preventDefault();
+          const username = LoginForm.querySelector('input[type="text"]').value;
+          if (username) {
+            localStorage.setItem("trailhead_user", JSON.stringify({ username, loggedIn: true }));
+            alert("Welcome back, " + username + "!");
+            window.location.href = "index.html";
+          } else {
+            alert("Please enter your username");
+          }
+        });
+      }
+
+      if (RegForm) {
+        RegForm.addEventListener("submit", function(e) {
+          e.preventDefault();
+          const username = RegForm.querySelector('input[type="text"]').value;
+          const email = RegForm.querySelector('input[type="email"]').value;
+          if (username && email) {
+            localStorage.setItem("trailhead_user", JSON.stringify({ username, email, loggedIn: true }));
+            alert("Account created! Welcome, " + username + "!");
+            window.location.href = "index.html";
+          } else {
+            alert("Please enter username and email");
+          }
+        });
+      }
+    });
+  </script>
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
